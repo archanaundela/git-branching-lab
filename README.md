@@ -1,2 +1,4 @@
-# git-branching-lab
+# git-branching
+
 git branching and merging
+
